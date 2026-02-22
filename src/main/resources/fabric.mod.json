@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "echo_of_chat",
+  "version": "1.0.0",
+  "name": "Echo of Chat",
+  "description": "High-end RPG Dialogue Mod with Workshop 47 aesthetics.",
+  "authors": [
+    "Hamsterfuchs"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/HamsterFuchsv/echo-of-chat"
+  },
+  "license": "MIT",
+  "icon": "assets/echo_of_chat/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "me.hamsterfuchs.echoofchat.EchoOfChat"
+    ]
+  },
+  "mixins": [
+    "echo_of_chat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cloth-config2": "*"
+  }
+}
